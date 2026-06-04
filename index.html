@@ -1,18 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<title>Harbor Light Wealth & Retirement Strategies | South Shore Massachusetts</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Harbor Light Wealth &amp; Retirement Strategies | South Shore Massachusetts</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --navy:#0B1F3A;--navy-deep:#060F1D;--navy-mid:#122848;--navy-light:#1C3A5E;
-  --gold:#C9A84C;--gold-light:#E2C47A;--cream:#FAF8F3;--white:#FFFFFF;
-  --text-navy:#0B1F3A;--text-mid:#2E4460;--text-muted:#617A96;
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Raleway',sans-serif;
+--navy:#0B1F3A;--navy-deep:#060F1D;--navy-mid:#122848;--navy-light:#1C3A5E;
+--gold:#C9A84C;--gold-light:#E2C47A;--cream:#FAF8F3;--white:#FFFFFF;
+--text-navy:#0B1F3A;--text-mid:#2E4460;--text-muted:#617A96;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Raleway',sans-serif;
 }
+@keyframes shimmer-glow{0%{filter:drop-shadow(0 0 8px rgba(201,168,76,0.3)) drop-shadow(0 0 16px rgba(201,168,76,0.15))}50%{filter:drop-shadow(0 0 20px rgba(201,168,76,0.6)) drop-shadow(0 0 32px rgba(201,168,76,0.3))}100%{filter:drop-shadow(0 0 8px rgba(201,168,76,0.3)) drop-shadow(0 0 16px rgba(201,168,76,0.15))}}
+@keyframes logo-shimmer{0%{filter:drop-shadow(0 0 8px rgba(201,168,76,0.3)) drop-shadow(0 0 16px rgba(201,168,76,0.15))}50%{filter:drop-shadow(0 0 20px rgba(201,168,76,0.6)) drop-shadow(0 0 32px rgba(201,168,76,0.3))}100%{filter:drop-shadow(0 0 8px rgba(201,168,76,0.3)) drop-shadow(0 0 16px rgba(201,168,76,0.15))}}
+@keyframes card-rise{0%{opacity:0;transform:translateY(40px)}100%{opacity:1;transform:translateY(0)}}
+.pulse-glow{animation:shimmer-glow 3s ease-in-out infinite;border-radius:8px;transition:transform 0.3s ease}
+.logo-glow{animation:logo-shimmer 3s ease-in-out infinite;border-radius:8px;transition:transform 0.3s ease}
+.logo-glow:hover{transform:scale(1.05)}
 html{scroll-behavior:smooth}
 body{font-family:var(--sans);background:var(--cream);color:var(--text-navy);font-size:1rem}
 section{padding:5rem 5%}
@@ -20,16 +26,19 @@ section{padding:5rem 5%}
 .section-title em{font-style:italic;color:var(--gold)}
 .section-title-light{color:var(--white)}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.2rem 5%;background:rgba(6,15,29,0.96);border-bottom:1px solid rgba(201,168,76,0.14)}
+.nav-brand{text-decoration:none;font-family:var(--serif);font-size:22px;color:#fff;font-weight:400;white-space:nowrap}
 .nav-links{display:flex;align-items:center;gap:2.2rem;list-style:none}
 .nav-links a{font-size:0.72rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.72);text-decoration:none}
 .nav-cta-btn{color:var(--navy)!important;background:var(--gold);padding:0.7rem 1.5rem;border-radius:3px}
+.nav-toggle{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:6px;z-index:200}
+.nav-toggle span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:all 0.3s}
 #hero{min-height:100vh;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:9rem 5% 6rem}
 .hero-bg{position:absolute;inset:0;z-index:0;background:var(--navy-deep)}
 .hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.42}
 .hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(6,15,29,0.9) 0%,rgba(6,15,29,0.6) 50%,rgba(6,15,29,0.3) 100%)}
 .hero-content{position:relative;z-index:2;max-width:760px}
 .hero-title{font-family:var(--serif);font-size:clamp(3.2rem,6vw,5.8rem);font-weight:300;line-height:1.06;color:var(--white);margin-bottom:1.6rem}
-.hero-title em{font-style:italic;color:var(--gold-light)}
+.hero-title em{font-style:italic;color:var(--gold-light);font-size:clamp(2rem,4vw,4rem)}
 .hero-sub{font-size:1.1rem;font-weight:300;line-height:1.9;color:rgba(255,255,255,0.65);max-width:580px;margin-bottom:2.4rem}
 .btn-primary{font-size:0.72rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--navy);background:var(--gold);border:none;padding:1.15rem 2.6rem;border-radius:3px;cursor:pointer;text-decoration:none;display:inline-block}
 .btn-ghost{font-size:0.72rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.8);background:transparent;border:1px solid rgba(201,168,76,0.38);padding:1.15rem 2.6rem;border-radius:3px;cursor:pointer;text-decoration:none;display:inline-block}
@@ -97,160 +106,195 @@ footer{background:var(--navy-deep);padding:4.5rem 5% 2rem;border-top:1px solid r
 .section-eyebrow-line{width:36px;height:1px;background:var(--gold)}
 .section-eyebrow-text{font-size:0.62rem;font-weight:600;letter-spacing:0.26em;text-transform:uppercase;color:var(--gold)}
 .section-sub{font-size:1.1rem;font-weight:300;line-height:1.85;color:var(--text-muted);max-width:580px}
-.ornament{display:flex;align-items:center;justify-content:center;gap:1rem;margin-bottom:3rem}
-.ornament-line{flex:1;max-width:100px;height:1px;background:rgba(201,168,76,0.22)}
-.ornament-diamond{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+.floating-side-tab{position:fixed;right:0;top:45%;background-color:#0A192F;border-left:3px solid #D4AF37;padding:20px 12px;cursor:pointer;text-decoration:none;transition:all 0.3s ease;z-index:999999;box-shadow:-5px 0px 25px rgba(0,0,0,0.4);writing-mode:vertical-rl;transform:rotate(180deg);display:flex;align-items:center;justify-content:center}
+.floating-side-tab span{color:#D4AF37;font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;font-family:var(--serif)}
+.floating-side-tab:hover{background-color:#112A4D;padding-right:20px}
+.luxury-hover-container{position:relative;padding:30px;display:inline-block}
+.premium-btn{background-color:#D4AF37;color:#0A192F;font-family:var(--serif);font-size:14px;font-weight:bold;letter-spacing:3px;text-transform:uppercase;padding:18px 40px;border:none;cursor:pointer;text-decoration:none;display:inline-block;position:relative;z-index:2;border-radius:0px;transition:color 0.3s ease,transform 0.3s cubic-bezier(0.25,1,0.5,1)}
 @media(max-width:1000px){
-  #about,#contact{grid-template-columns:1fr;gap:3rem}
-  .services-grid{grid-template-columns:1fr 1fr}
-  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
-  .g-item:first-child{grid-row:span 1}
-  .footer-top{grid-template-columns:1fr 1fr;gap:2.5rem}
-  #stat-banner{grid-template-columns:1fr 1fr}
-  .limra-grid{grid-template-columns:1fr}
-  .hero-stats{gap:2.5rem}
+#about,#contact{grid-template-columns:1fr;gap:3rem}
+.services-grid{grid-template-columns:1fr 1fr}
+.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+.g-item:first-child{grid-row:span 1}
+.footer-top{grid-template-columns:1fr 1fr;gap:2.5rem}
+#stat-banner{grid-template-columns:1fr 1fr}
+.limra-grid{grid-template-columns:1fr}
+.hero-stats{gap:2.5rem;flex-direction:column}
+.about-photo-stack{height:400px}
 }
-@media(max-width:600px){
-  .services-grid{grid-template-columns:1fr}
-  .gallery-grid{grid-template-columns:1fr}
-  .about-pillars{grid-template-columns:1fr}
-  .footer-top{grid-template-columns:1fr}
+@media(max-width:768px){
+section{padding:3rem 5%}
+.section-title{font-size:clamp(1.8rem,5vw,2.4rem)}
+.hero-title{font-size:clamp(2rem,6vw,3.2rem)}
+.services-grid{grid-template-columns:1fr}
+.footer-top{grid-template-columns:1fr;gap:2rem}
+#stat-banner{grid-template-columns:1fr 1fr}
+.banner-stat{padding:1rem 1.5rem}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+nav{padding:0.9rem 5%;flex-wrap:nowrap;position:fixed}
+.nav-toggle{display:flex}
+.nav-links{display:none;flex-direction:column;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(6,15,29,0.98);justify-content:center;align-items:center;gap:2rem;z-index:150;padding:2rem}
+.nav-links.open{display:flex}
+.nav-links a{font-size:1rem;letter-spacing:0.2em}
+.nav-cta-btn{padding:1rem 2rem;font-size:0.9rem}
+.floating-side-tab{padding:12px 8px}
+}
+@media(max-width:480px){
+section{padding:2rem 5%}
+.hero-title{font-size:clamp(1.8rem,6vw,2.4rem)}
+.section-title{font-size:clamp(1.5rem,5vw,2rem)}
+.services-grid{grid-template-columns:1fr}
+.about-pillars{grid-template-columns:1fr}
+.gallery-grid{grid-template-columns:1fr;gap:3px}
+.hero-stats{grid-template-columns:1fr;gap:1rem}
+.hero-actions{flex-direction:column;width:100%}
+.hero-actions a,.hero-actions .luxury-hover-container{width:100%}
+.luxury-hover-container{padding:10px 0}
+.premium-btn{width:100%;text-align:center}
+#hero{padding:6rem 5% 3rem}
+.about-photo-stack{height:300px;margin-bottom:2rem}
+.footer-top{grid-template-columns:1fr}
+.footer-bottom{flex-direction:column;gap:1.5rem;text-align:center}
+.banner-stat-num{font-size:1.6rem}
+.limra-card-stat{font-size:2rem}
+.floating-side-tab{display:none}
+#stat-banner{grid-template-columns:1fr}
+.banner-stat{border-right:none;border-bottom:1px solid rgba(201,168,76,0.12)}
+.banner-stat:last-child{border-bottom:none}
+#contact{grid-template-columns:1fr}
+.contact-cta-col{display:flex;flex-direction:column;align-items:center;width:100%}
 }
 </style>
 </head>
 <body>
 <nav id="nav">
-  <a href="#hero" style="text-decoration:none;font-family:var(--serif);font-size:1.4rem;color:var(--white)">Harbor Light</a>
-  <ul class="nav-links">
-    <li><a href="#about">Our Story</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#gallery">Our Approach</a></li>
-    <li><a href="#limra-strip">Why Now</a></li>
-    <li><a href="#contact" class="nav-cta-btn">Free Consultation</a></li>
-  </ul>
+<a href="#hero" class="nav-brand">Harbor Light</a>
+<button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#about">OUR STORY</a></li>
+<li><a href="#services">SERVICES</a></li>
+<li><a href="#gallery">OUR APPROACH</a></li>
+<li><a href="#limra-strip">WHY NOW</a></li>
+<li><a href="https://form.typeform.com/to/GkqqqLwM" target="_blank" rel="noopener noreferrer" class="nav-cta-btn pulse-glow">FREE CONSULTATION</a></li>
+</ul>
 </nav>
 <section id="hero">
-  <div class="hero-bg">
-    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=85&fit=crop" alt="South Shore Massachusetts coastline" loading="eager"/>
-  </div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="eyebrow">
-      <div class="eyebrow-line"></div>
-      <span class="eyebrow-text">South Shore Massachusetts · Since 1999</span>
-    </div>
-    <h1 class="hero-title">Your Retirement.<br><em>Charted with Clarity.</em><br>Anchored in Trust.</h1>
-    <p class="hero-sub">Like a lighthouse guiding mariners safely to harbor, Harbor Light illuminates the path to the retirement you've worked a lifetime to reach — with protected income, legacy planning, and a fiduciary commitment to your family.</p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn-primary">Begin Your Voyage →</a>
-      <a href="#about" class="btn-ghost">Discover Our Approach</a>
-    </div>
-    <div class="hero-stats">
-      <div><span class="hero-stat-num">1,000+</span><span class="hero-stat-label">Families Guided</span></div>
-      <div><span class="hero-stat-num">25</span><span class="hero-stat-label">Years of Experience</span></div>
-      <div><span class="hero-stat-num">100%</span><span class="hero-stat-label">Independent & Fiduciary</span></div>
-    </div>
-  </div>
+<div class="hero-bg"><img loading="eager" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=85&fit=crop" alt="South Shore Massachusetts coastline"></div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">SOUTH SHORE MASSACHUSETTS &amp; BEYOND</span></div>
+<h1 class="hero-title">Your Retirement.<br><em>Charted with Clarity.</em><br>Anchored in Trust.</h1>
+<p class="hero-sub">Like a lighthouse guiding mariners safely to harbor, Harbor Light illuminates the path to the retirement you've worked a lifetime to reach — with protected income, legacy planning, and the personalized care and protection your family deserves.</p>
+<div class="hero-actions">
+<div class="luxury-hover-container"><a href="https://form.typeform.com/to/GkqqqLwM" target="_blank" rel="noopener noreferrer" class="btn-primary premium-btn pulse-glow">BEGIN YOUR VOYAGE →</a></div>
+<a href="#about" class="btn-ghost">DISCOVER OUR APPROACH</a>
+</div>
+<div class="hero-stats">
+<div><span class="hero-stat-num">1,000+</span><span class="hero-stat-label">FAMILIES GUIDED</span></div>
+<div><span class="hero-stat-num">25</span><span class="hero-stat-label">YEARS OF EXPERIENCE</span></div>
+<div><span class="hero-stat-num">100%</span><span class="hero-stat-label">INDEPENDENT</span></div>
+</div>
+</div>
 </section>
 <div id="stat-banner">
-  <div class="banner-stat"><span class="banner-stat-num">FIC & FICF</span><span class="banner-stat-label">Professional Designations</span></div>
-  <div class="banner-stat"><span class="banner-stat-num">MDRT</span><span class="banner-stat-label">Million Dollar Round Table Member</span></div>
-  <div class="banner-stat"><span class="banner-stat-num">Independent</span><span class="banner-stat-label">No Product Quotas · No Conflicts</span></div>
-  <div class="banner-stat"><span class="banner-stat-num">Complimentary</span><span class="banner-stat-label">First Consultation · Always</span></div>
+<div class="banner-stat"><span class="banner-stat-num">FIC &amp; FICF</span><span class="banner-stat-label">PROFESSIONAL DESIGNATIONS</span></div>
+<div class="banner-stat"><span class="banner-stat-num">MDRT</span><span class="banner-stat-label">MILLION DOLLAR ROUND TABLE QUALIFYING MEMBER</span></div>
+<div class="banner-stat"><span class="banner-stat-num">Independent</span><span class="banner-stat-label">NO PRODUCT QUOTAS · WE WORK FOR YOU &amp; YOUR FAMILY</span></div>
+<div class="banner-stat"><span class="banner-stat-num">Complimentary</span><span class="banner-stat-label">FIRST CONSULTATION · ALWAYS</span></div>
 </div>
 <section id="about">
-  <div class="about-photo-stack">
-    <div class="about-photo-main"><img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=900&q=80&fit=crop" alt="Retired couple"/></div>
-    <div class="about-photo-accent"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80&fit=crop" alt="Young family"/></div>
-  </div>
-  <div>
-    <div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">Our Story</span></div>
-    <h2 class="section-title">Trusted Counsel<br>for <em>25 Years</em></h2>
-    <p class="about-body">Harbor Light was born on the South Shore of Massachusetts from a simple belief: every family deserves the same quality of guidance once reserved for the privileged few. For 25 years, we have served as a trusted, family-run practice helping individuals and couples navigate life's most consequential financial decisions.</p>
-    <p class="about-body">Our founder holds the prestigious FIC and FICF designations and is a qualifying member of the Million Dollar Round Table — an honor earned by fewer than 1% of agents worldwide.</p>
-    <div class="about-pillars">
-      <div class="about-pillar"><div class="about-pillar-title">Fiduciary Standard</div><div class="about-pillar-body">We are legally and ethically bound to place your interests above all else.</div></div>
-      <div class="about-pillar"><div class="about-pillar-title">We Come to You</div><div class="about-pillar-body">We meet where you're comfortable — your home, your table, your terms.</div></div>
-      <div class="about-pillar"><div class="about-pillar-title">Protected Income</div><div class="about-pillar-body">We specialize in solutions that protect and guarantee your retirement income.</div></div>
-      <div class="about-pillar"><div class="about-pillar-title">Generational Legacy</div><div class="about-pillar-body">We help write the next chapter through legacy planning and wealth preservation.</div></div>
-    </div>
-  </div>
+<div class="about-photo-stack">
+<div class="about-photo-main"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80&fit=crop" alt="Cape Cod lighthouse"></div>
+<div class="about-photo-accent"><img src="https://images.unsplash.com/photo-1543269664-76bc3997d9ea?w=600&q=80&fit=crop" alt="Retirement planning"></div>
+</div>
+<div>
+<div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">OUR STORY</span></div>
+<h2 class="section-title">Trusted Counsel<br>for <em>25 Years</em></h2>
+<p class="about-body">Harbor Light was born on the South Shore of Massachusetts from a simple belief: every family deserves the same quality of guidance once reserved for the privileged few. For 25 years, we have served as a trusted, family-run firm helping individuals and couples navigate life's most consequential financial decisions.</p>
+<p class="about-body">Our CEO and Co-Founder, Ed Manrique, holds the prestigious FIC and FICF designations and is a qualifying member of the Million Dollar Round Table — an honor earned by fewer than 1% of agents worldwide.</p>
+<div class="about-pillars">
+<div class="about-pillar"><div class="about-pillar-title">Fiduciary Standard</div><div class="about-pillar-body">We are ethically bound to place your interests above all else.</div></div>
+<div class="about-pillar"><div class="about-pillar-title">We Come to You</div><div class="about-pillar-body">We meet where you're comfortable — your home, your table, your terms.</div></div>
+<div class="about-pillar"><div class="about-pillar-title">Protected Income</div><div class="about-pillar-body">We specialize in solutions that protect and guarantee your retirement income.</div></div>
+<div class="about-pillar"><div class="about-pillar-title">Generational Legacy</div><div class="about-pillar-body">We help write the next chapter through legacy planning and wealth preservation.</div></div>
+</div>
+</div>
 </section>
 <section id="limra-strip">
-  <div style="text-align:center">
-    <div class="section-eyebrow" style="justify-content:center"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">The Retirement Reality</span><div class="section-eyebrow-line"></div></div>
-    <h2 class="section-title section-title-light">The Numbers<br><em>Don't Lie</em></h2>
-    <p class="section-sub" style="color:rgba(255,255,255,0.45);margin:0 auto;text-align:center">Every day, 10,000 Americans turn 65. Are you ready for the retirement income challenge of a lifetime?</p>
-  </div>
-  <div class="limra-grid">
-    <div class="limra-card"><div class="limra-card-stat">10,000</div><div class="limra-card-body">Americans turn 65 every single day — a tidal wave of retirees that will peak through 2030.</div><div class="limra-card-source">Source: Alliance for Lifetime Income</div></div>
-    <div class="limra-card"><div class="limra-card-stat">51%</div><div class="limra-card-body">Of retirees say their greatest fear is outliving their savings. Protected income solutions are the only vehicles that guarantee income you cannot outlive.</div><div class="limra-card-source">Source: LIMRA Secure Retirement Institute</div></div>
-    <div class="limra-card"><div class="limra-card-stat">$9.8T</div><div class="limra-card-body">Is the projected value of annuity-based protected income assets by 2030.</div><div class="limra-card-source">Source: LIMRA Industry Forecast 2024</div></div>
-  </div>
+<div style="text-align:center">
+<div class="section-eyebrow" style="justify-content:center"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">THE RETIREMENT REALITY</span><div class="section-eyebrow-line"></div></div>
+<h2 class="section-title section-title-light">The Numbers<br><em>Don't Lie</em></h2>
+<p class="section-sub" style="color:rgba(255,255,255,0.45);margin:0 auto;text-align:center">Every day, 10,000 Americans turn 65. Are you ready for the retirement income challenge of a lifetime?</p>
+</div>
+<div class="limra-grid">
+<div class="limra-card"><div class="limra-card-stat">10,000</div><div class="limra-card-body">Americans turn 65 every single day — a tidal wave of retirees that will peak through 2030.</div><div class="limra-card-source">Source: Alliance for Lifetime Income</div></div>
+<div class="limra-card"><div class="limra-card-stat">51%</div><div class="limra-card-body">Of retirees say their greatest fear is outliving their savings. Protected income solutions are the only vehicles that guarantee income you cannot outlive.</div><div class="limra-card-source">Source: LIMRA Secure Retirement Institute</div></div>
+<div class="limra-card"><div class="limra-card-stat">$9.8T</div><div class="limra-card-body">Is the projected value of annuity-based protected income assets by 2030.</div><div class="limra-card-source">Source: LIMRA Industry Forecast 2024</div></div>
+</div>
 </section>
 <section id="services">
-  <div>
-    <div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">Wealth & Retirement Analysis</span></div>
-    <h2 class="section-title">Solutions Built<br>Around <em>Your Needs</em></h2>
-    <p class="section-sub">We don't lead with products — we start with your story.</p>
-  </div>
-  <div class="services-grid">
-    <div class="svc-card"><div class="svc-num">01</div><h3 class="svc-title">Retirement Income Planning</h3><p class="svc-body">Design a reliable, tax-efficient income strategy that supports your lifestyle for life.</p><a href="#contact" class="svc-link">Start the Conversation →</a></div>
-    <div class="svc-card"><div class="svc-num">02</div><h3 class="svc-title">Protected Income Strategies</h3><p class="svc-body">We create income floors you cannot outlive — giving you confidence to spend in retirement.</p><a href="#contact" class="svc-link">Start the Conversation →</a></div>
-    <div class="svc-card"><div class="svc-num">03</div><h3 class="svc-title">Legacy & Estate Planning</h3><p class="svc-body">We coordinate legacy strategies that transfer your wealth to those you love, on your terms.</p><a href="#contact" class="svc-link">Start the Conversation →</a></div>
-    <div class="svc-card"><div class="svc-num">04</div><h3 class="svc-title">Wealth Leveraging Strategies</h3><p class="svc-body">Using permanent life insurance and structured products to amplify the impact of your assets.</p><a href="#contact" class="svc-link">Start the Conversation →</a></div>
-    <div class="svc-card"><div class="svc-num">05</div><h3 class="svc-title">Social Security Optimization</h3><p class="svc-body">We model every scenario to maximize your Social Security benefit as a family unit.</p><a href="#contact" class="svc-link">Start the Conversation →</a></div>
-    <div class="svc-card"><div class="svc-num">06</div><h3 class="svc-title">Family & Long-Term Care Planning</h3><p class="svc-body">Building financial foundations for young families and protecting against long-term care costs.</p><a href="#contact" class="svc-link">Start the Conversation →</a></div>
-  </div>
+<div>
+<div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">WEALTH &amp; RETIREMENT ANALYSIS</span></div>
+<h2 class="section-title">Solutions Built<br>Around <em>Your Needs</em></h2>
+<p class="section-sub">We don't lead with products — we start with your story.</p>
+</div>
+<div class="services-grid">
+<div class="svc-card"><div class="svc-num">01</div><h3 class="svc-title">Retirement Income Planning</h3><p class="svc-body">Design a reliable, tax-efficient income strategy that supports your lifestyle for life.</p><a href="#contact" class="svc-link">START THE CONVERSATION →</a></div>
+<div class="svc-card"><div class="svc-num">02</div><h3 class="svc-title">Protected Income Strategies</h3><p class="svc-body">We create income floors you cannot outlive — giving you confidence to spend in retirement.</p><a href="#contact" class="svc-link">START THE CONVERSATION →</a></div>
+<div class="svc-card"><div class="svc-num">03</div><h3 class="svc-title">Legacy &amp; Estate Planning</h3><p class="svc-body">We coordinate legacy strategies that transfer your wealth to those you love, on your terms.</p><a href="#contact" class="svc-link">START THE CONVERSATION →</a></div>
+<div class="svc-card"><div class="svc-num">04</div><h3 class="svc-title">Wealth Leveraging Strategies</h3><p class="svc-body">Using permanent life insurance and structured products to amplify the impact of your assets.</p><a href="#contact" class="svc-link">START THE CONVERSATION →</a></div>
+<div class="svc-card"><div class="svc-num">05</div><h3 class="svc-title">Social Security Optimization</h3><p class="svc-body">We model every scenario to maximize your Social Security benefit as a family unit.</p><a href="#contact" class="svc-link">START THE CONVERSATION →</a></div>
+<div class="svc-card"><div class="svc-num">06</div><h3 class="svc-title">Family &amp; Long-Term Care Planning</h3><p class="svc-body">Building financial foundations for young families and protecting against long-term care costs.</p><a href="#contact" class="svc-link">START THE CONVERSATION →</a></div>
+</div>
 </section>
 <section id="gallery">
-  <div>
-    <div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">The Harbor Light Experience</span></div>
-    <h2 class="section-title section-title-light">The Life You've<br><em>Worked So Hard For</em></h2>
-    <p class="section-sub" style="color:rgba(255,255,255,0.48)">We believe retirement is not an ending — it is the great voyage.</p>
-  </div>
-  <div class="gallery-grid">
-    <div class="g-item"><img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=900&q=80&fit=crop" alt="Retired couple"/><div class="g-overlay"></div><div class="g-label">The Retirement You Deserve</div></div>
-    <div class="g-item"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600&q=80&fit=crop" alt="Nautical chart"/><div class="g-overlay"></div><div class="g-label">Mapping Your Future</div></div>
-    <div class="g-item"><img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=600&q=80&fit=crop" alt="Family"/><div class="g-overlay"></div><div class="g-label">Family & Legacy</div></div>
-    <div class="g-item"><img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600&q=80&fit=crop" alt="Lighthouse"/><div class="g-overlay"></div><div class="g-label">South Shore Roots</div></div>
-    <div class="g-item"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191011?w=600&q=80&fit=crop" alt="Young family"/><div class="g-overlay"></div><div class="g-label">Planning for Every Generation</div></div>
-  </div>
+<div>
+<div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">THE HARBOR LIGHT EXPERIENCE</span></div>
+<h2 class="section-title section-title-light">The Life You've<br><em>Worked So Hard For</em></h2>
+<p class="section-sub" style="color:rgba(255,255,255,0.48)">We believe retirement is not an ending — it is the great voyage.</p>
+</div>
+<div class="gallery-grid">
+<div class="g-item"><img src="https://images.unsplash.com/photo-1573497491765-55d5d2e0f3f3?w=900&q=80&fit=crop" alt="Mature couple enjoying retirement"><div class="g-overlay"></div><div class="g-label">The Retirement You Deserve</div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&q=80&fit=crop" alt="Mapping your financial future"><div class="g-overlay"></div><div class="g-label">Mapping Your Future</div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80&fit=crop" alt="Family having dinner at home"><div class="g-overlay"></div><div class="g-label">Family &amp; Legacy</div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1569144157591-c60f3f82f137?w=600&q=80&fit=crop" alt="Cape Cod Canal golden hour"><div class="g-overlay"></div><div class="g-label">South Shore Roots</div></div>
+<div class="g-item"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191011?w=600&q=80&fit=crop" alt="Happy family"><div class="g-overlay"></div><div class="g-label">Planning for Every Generation</div></div>
+</div>
 </section>
 <section id="contact">
-  <div>
-    <div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">Begin Your Voyage</span></div>
-    <h2 class="section-title section-title-light">Your Complimentary<br><em>Consultation Awaits</em></h2>
-    <p class="section-sub" style="color:rgba(255,255,255,0.45);margin-bottom:2.5rem">Every great journey begins with a single conversation. No obligation. No pressure. Just clarity.</p>
-    <div class="contact-detail-list">
-      <div><div class="cd-label">Phone</div><div class="cd-val">(800) 555-0100</div></div>
-      <div><div class="cd-label">Email</div><div class="cd-val">info@harborlightwealth.com</div></div>
-      <div><div class="cd-label">Service Area</div><div class="cd-val">South Shore Massachusetts</div></div>
-    </div>
-  </div>
-  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(201,168,76,0.14);padding:3rem 2.4rem">
-    <h3 style="font-family:var(--serif);font-size:1.5rem;font-weight:300;color:var(--white);margin-bottom:0.5rem">Let's start with you</h3>
-    <p style="font-size:0.85rem;color:rgba(255,255,255,0.42);font-weight:300;margin-bottom:1.8rem;font-style:italic">Tell us a little about yourself so we can prepare for your consultation.</p>
-    <p style="color:rgba(255,255,255,0.5);font-size:0.85rem;line-height:2">First Name · Last Name · Email Address · Phone Number · Best Time to Reach You · Your Age</p>
-    <div style="margin-top:1.6rem"><a href="#" class="btn-primary">Begin My Voyage →</a></div>
-  </div>
+<div>
+<div class="section-eyebrow"><div class="section-eyebrow-line"></div><span class="section-eyebrow-text">BEGIN YOUR VOYAGE</span></div>
+<h2 class="section-title section-title-light">Your Complimentary<br><em>Consultation Awaits</em></h2>
+<p class="section-sub" style="color:rgba(255,255,255,0.45);margin-bottom:2rem">Every great journey begins with a single conversation. No obligation. No pressure. Just clarity.</p>
+<div class="contact-detail-list">
+<div><div class="cd-label">Phone</div><div class="cd-val">(508) 618-9991</div></div>
+<div><div class="cd-label">Email</div><div class="cd-val">info@harborlightretirement.com</div></div>
+<div><div class="cd-label">Office</div><div class="cd-val">South Shore, Massachusetts</div></div>
+</div>
+</div>
+<div class="contact-cta-col" style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:2rem;width:100%">
+<div class="luxury-hover-container"><a href="https://form.typeform.com/to/GkqqqLwM" class="btn-primary premium-btn pulse-glow" target="_blank" rel="noopener noreferrer">Book Your Consultation →</a></div>
+<a href="https://form.typeform.com/to/GkqqqLwM" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none">
+<div class="logo-glow" style="max-width:360px;padding:2rem 2.5rem;border:1px solid rgba(201,168,76,0.3);text-align:center">
+<div style="font-family:var(--serif);font-size:2rem;color:#fff;font-weight:300;letter-spacing:0.06em">Harbor Light</div>
+<div style="font-size:0.6rem;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-top:0.4rem">Wealth &amp; Retirement Strategies</div>
+</div>
+</a>
+</div>
 </section>
 <footer>
-  <div class="footer-top">
-    <div>
-      <div class="footer-brand-name">Harbor Light</div>
-      <div class="footer-brand-sub">Wealth & Retirement Strategies</div>
-      <p class="footer-desc">A trusted, family-run practice serving the South Shore of Massachusetts for 25 years.</p>
-    </div>
-    <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="#services">Retirement Income Planning</a></li><li><a href="#services">Protected Income Strategies</a></li><li><a href="#services">Legacy Planning</a></li><li><a href="#services">Wealth Leveraging</a></li><li><a href="#services">Social Security Optimization</a></li></ul></div>
-    <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="#about">Our Story</a></li><li><a href="#limra-strip">Why Act Now</a></li><li><a href="#gallery">Our Approach</a></li><li><a href="#contact">Contact Us</a></li></ul></div>
-    <div><div class="footer-col-title">Get Started</div><ul class="footer-links"><li><a href="#contact">Free Consultation</a></li><li><a href="#contact">Request a Call</a></li></ul></div>
-  </div>
-  <div class="footer-bottom">
-    <span class="footer-copy">© 2024 Harbor Light Wealth & Retirement Strategies. All rights reserved.</span>
-    <div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
-  </div>
+<div class="footer-top">
+<div><div class="footer-brand-name">Harbor Light</div><div class="footer-brand-sub">Wealth &amp; Retirement Strategies</div><p class="footer-desc">A trusted, family-run firm serving the South Shore of Massachusetts for 25 years.</p></div>
+<div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="#services">Retirement Income Planning</a></li><li><a href="#services">Protected Income Strategies</a></li><li><a href="#services">Legacy Planning</a></li><li><a href="#services">Wealth Leveraging</a></li><li><a href="#services">Social Security Optimization</a></li></ul></div>
+<div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="https://form.typeform.com/to/GkqqqLwM" target="_blank" rel="noopener noreferrer">Contact Us</a></li><li><a href="#limra-strip">Why Act Now</a></li><li><a href="#gallery">Our Approach</a></li><li><a href="#about">Our Story</a></li></ul></div>
+<div><div class="footer-col-title">Get Started</div><ul class="footer-links"><li><a href="https://form.typeform.com/to/GkqqqLwM" target="_blank" rel="noopener noreferrer">Free Consultation</a></li><li><a href="https://form.typeform.com/to/GkqqqLwM" target="_blank" rel="noopener noreferrer">Request a Call</a></li></ul></div>
+</div>
+<div class="footer-bottom">
+<span class="footer-copy">© 2026 Harbor Light Wealth &amp; Retirement Strategies. All rights reserved.</span>
+<div class="footer-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+</div>
 </footer>
-<div class="disclosure">Harbor Light Wealth & Retirement Strategies is an independent insurance agency licensed in the Commonwealth of Massachusetts. Our agents are licensed to sell insurance and annuity products. We are not registered as investment advisers with the SEC or any state securities authority. Life insurance and annuity products are offered through licensed insurance carriers and are not deposits, not FDIC-insured, not insured by any federal government agency, not guaranteed by the bank, and may go down in value.</div>
+<div class="disclosure">Harbor Light Wealth &amp; Retirement Strategies is an independent insurance agency licensed in the Commonwealth of Massachusetts. Our agents are licensed to sell insurance and annuity products. We are not registered as investment advisers with the SEC or any state securities authority. Life insurance and annuity products are offered through licensed insurance carriers and are not deposits, not FDIC-insured, not insured by any federal government agency, and not guaranteed by the bank.</div>
+<a href="https://form.typeform.com/to/GkqqqLwM" class="floating-side-tab" target="_blank" rel="noopener noreferrer"><span>Contact Us</span></a>
 </body>
 </html>
